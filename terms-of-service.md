@@ -1,14 +1,14 @@
 # Boost Cam Terms of Service
 
-Effective and last updated December 17, 2026
+Effective and last updated December 18, 2026
 
 These terms govern the Boost Cam services operated by Marian Pliatsko in Alberta, Canada. By using Boost Cam, you agree to these terms. If you do not agree, please stop using the service. Our [Privacy Policy](privacy-policy) explains how we handle personal information.
 
-These terms apply in every country or region where Boost Cam is offered. Availability, pricing, taxes, trial eligibility and certain features can vary by App Store storefront.
+These terms apply in every country or region where Boost Cam is offered. Feature availability may vary by region.
 
 ## Using Boost Cam
 
-Boost Cam lets you capture and edit photos and videos, apply film-inspired looks, create filters and organize your work. Some features depend on your device, permissions, network, region or subscription. You may use supported features as a guest. You must be able to agree to these terms under applicable law or have the required permission from a parent or guardian.
+Boost Cam lets you capture and edit photos and videos, apply film-inspired looks, create filters and organize your work. Some features depend on your device, permissions, network, region or account settings. You may use supported features as a guest. You must be able to agree to these terms under applicable law or have the required permission from a parent or guardian.
 
 If you create an account, keep your sign-in details secure and tell us promptly if you suspect unauthorized access. Do not misuse the service, interfere with other users, bypass access controls, distribute harmful material or violate anyone’s privacy or intellectual property rights.
 
@@ -24,21 +24,17 @@ The [Apple Standard End User License Agreement](https://www.apple.com/legal/inte
 
 Film and camera names describe the styles that presets are designed to resemble. They belong to their respective owners and do not imply endorsement. See **Settings → About** in Boost Cam for trademark notices, LUT credits and third-party licenses.
 
-## Boost Cam Pro
+## Free launch access
 
-Boost Cam offers optional monthly and yearly auto-renewing subscriptions. Before purchase, the App Store displays the applicable price, currency, billing period and any available trial or introductory offer. Apple charges your Apple Account when you confirm a paid purchase.
+All features in Boost Cam 1.0 are free at launch, including all filters and export options. There are no in-app purchases or subscriptions. You do not need to enter payment details, and there is nothing to cancel.
 
-If you accept a free trial, the subscription converts to a paid plan at the price shown when you subscribe unless you cancel in time. Subscriptions renew automatically for the selected period unless canceled. To avoid renewal, cancel at least 24 hours before the current trial or billing period ends. Apple may charge for renewal during the final 24 hours of the current period.
+Some features may cost extra in a future version. If we introduce paid options, we will explain the price and terms before you decide whether to purchase. Your free access will never convert automatically into a paid plan.
 
-- **Manage or cancel** in iPhone Settings → your name → Subscriptions → Boost Cam. See [Apple’s cancellation instructions](https://support.apple.com/en-us/118428).
-- **Restore purchases** from Boost Cam Settings using the Apple Account used to subscribe.
-- **Request a refund** through [Apple](https://reportaproblem.apple.com/). Apple handles payment and refund decisions, subject to applicable consumer rights.
-
-Deleting Boost Cam or your Boost Cam account does not cancel your subscription. When Pro access ends, features that require Pro may lock and new iCloud uploads pause. Previously backed-up material remains eligible for restoration while available in your linked accounts.
+Optional backups, where available, use your own iCloud storage. Your internet provider or Apple may charge you separately for services you choose, such as mobile data or additional storage.
 
 ## Local consumer rights
 
-Your local law may provide rights to cancel a purchase, withdraw from an agreement, request a refund or obtain a remedy for a defective digital service. These rights remain in effect. Where required, Apple may ask for your express agreement to begin digital delivery during a withdrawal period and explain how that affects withdrawal rights. Contact us if you need help exercising a right against us.
+You retain all mandatory consumer rights and remedies under the laws that apply where you live. Contact us if you need help exercising those rights.
 
 ## Storage and deletion
 

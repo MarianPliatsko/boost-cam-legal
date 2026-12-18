@@ -1,6 +1,6 @@
 # Boost Cam Privacy Policy
 
-Effective and last updated December 17, 2026
+Effective and last updated December 18, 2026
 
 Marian Pliatsko of Alberta, Canada operates Boost Cam and is responsible for the personal information described here. This policy covers the iOS app, its camera extensions, related services and these public pages. You can reach the privacy contact at [support.boostcam@gmail.com](mailto:support.boostcam@gmail.com).
 
@@ -14,7 +14,7 @@ Three separate settings control where copies go.
 
 - **Sync with Photos** is on by default. With your permission, Boost Cam adds new captures to Apple Photos. Saving the original can create an extra copy. If sync is on, confirming deletion in Boost Cam can also delete linked copies in Apple Photos. Your iCloud Photos settings determine whether those changes reach other devices.
 - **Sync Boost Cam data** lets signed-in users sync profile information, custom filters and preferences through our account service. Turning this on alone does not enable iCloud Backup. If you used an earlier version that stored media on our servers, those copies may remain available for restoration or deletion.
-- **iCloud Backup**, where available, uses the private CloudKit storage of your Apple Account. You choose whether to include existing items or only new ones. Backups may include photos, originals, videos, audio, edits, albums and embedded metadata. This is separate from iCloud Photos and can use additional space. Uploads require Pro access. You can restore existing backups after Pro ends using the same Boost Cam and Apple accounts.
+- **iCloud Backup**, where available, uses the private CloudKit storage of your Apple Account. You choose whether to include existing items or only new ones. Backups may include photos, originals, videos, audio, edits, albums and embedded metadata. This is separate from iCloud Photos and can use additional space. If you have an existing backup, use the same Boost Cam and Apple accounts to restore it.
 
 Offline changes may wait on the device and sync when connectivity and access return. Turning a sync option off stops future transfers under that option. It does not erase existing copies.
 
@@ -26,13 +26,13 @@ Offline changes may wait on the device and sync when connectivity and access ret
 
 You can change permissions in iOS Settings. Features that depend on a permission may stop working if you revoke it.
 
-## Accounts, network services and purchases
+## Accounts, network services and launch preferences
 
 When you register or sign in, we use Supabase for authentication and account services. Information can include an account ID, email address, authentication records and any profile name or photo you provide. Sign in with Apple can supply an Apple identifier, a name and an email or relay address. We use this information to authenticate you, secure your account and provide the features you choose.
 
 Even in guest mode, the app can request filters, artwork, recommendations and version requirements. Network services receive connection information such as an IP address, request time and app version. We use it to deliver content, support compatibility, diagnose failures and protect the service.
 
-Apple handles App Store billing. Boost Cam checks purchase and subscription status through StoreKit to unlock features and restore purchases. We do not receive your payment card number.
+Boost Cam 1.0 is free and offers no purchases or subscriptions. We do not collect payment details or check subscription status. The app saves a setting on your device to remember that you have seen the free launch message. This setting does not start a trial or track how long you use the app.
 
 ## Sharing, support and diagnostics
 
@@ -54,7 +54,7 @@ The countries involved depend on the service and your account settings. Where a 
 
 We keep account and synced information while your account is active or until you delete the relevant data. We retain support correspondence, security logs and diagnostics only as long as needed to resolve issues, protect the service or satisfy legal obligations. Deleted records may persist temporarily in restricted backups until those backups rotate. We use access controls and encrypted network connections. No storage or transmission method can eliminate all risk.
 
-To delete your account, go to **Profile → Settings → Delete account** in Boost Cam and complete the identity check. This requests permanent removal of the account and associated server data. Removing private iCloud backups may require access to the original Apple Account and a network connection. If you cannot complete deletion, contact us. Review local files, Apple Photos and shared copies separately. Manage your Apple subscription separately as well.
+To delete your account, go to **Profile → Settings → Delete account** in Boost Cam and complete the identity check. This requests permanent removal of the account and associated server data. Removing private iCloud backups may require access to the original Apple Account and a network connection. If you cannot complete deletion, contact us. Deleting your account does not automatically remove photos and videos saved on your device, in Apple Photos or by people you shared them with. Review those copies separately.
 
 ## Your rights and choices
 
@@ -64,7 +64,7 @@ You may request access to or correction of your personal information, request de
 
 Where applicable, Marian Pliatsko is the data controller. Depending on the feature and the law that applies, we process information on the following grounds.
 
-- **Providing the service you request.** Account access, syncing, restoring purchases, providing subscriptions and responding to service requests may require processing to perform our agreement with you. If you do not provide required account information, signed-in features will be unavailable.
+- **Providing the service you request.** Account access, syncing, restoring backups and responding to service requests may require processing to perform our agreement with you. If you do not provide required account information, signed-in features will be unavailable.
 - **Consent.** We seek permission for optional features such as location access. Where processing relies on consent, you may withdraw it at any time using the relevant settings or by contacting us. Withdrawal does not affect the lawfulness of earlier processing.
 - **Legitimate interests.** Where permitted, we use limited network and diagnostic information to secure the service, prevent misuse and investigate faults, subject to your interests and rights.
 - **Legal duties.** We may need to preserve or disclose records to comply with a legal obligation.
