@@ -4,6 +4,8 @@ Effective and last updated December 17, 2026
 
 Marian Pliatsko of Alberta, Canada operates Boost Cam and is responsible for the personal information described here. This policy covers the iOS app, its camera extensions, related services and these public pages. You can reach the privacy contact at [support.boostcam@gmail.com](mailto:support.boostcam@gmail.com).
 
+This policy applies wherever Boost Cam is available. Canada is the operator’s location. Your local privacy laws may give you additional rights.
+
 ## Where your photos go
 
 You can take and edit photos as a guest. Boost Cam processes camera previews and edits on your device. Local storage can include photos, original files, videos with sound, edits, thumbnails, albums, favorites, filters and settings. Signing out can leave this material on your device.
@@ -46,6 +48,8 @@ We use [Supabase](https://supabase.com/privacy) for account services, storage an
 
 Providers may process information outside Canada, including in the United States, where local laws may allow authorities to access it. Contact us for details about our use of providers outside Canada and our related policies and practices.
 
+The countries involved depend on the service and your account settings. Where a transfer requires safeguards, the relevant mechanism may be a decision that the recipient provides adequate protection or contractual safeguards such as standard contractual clauses. You may ask us which countries and safeguards apply to your data and how to obtain a copy of applicable safeguards.
+
 ## Retention, security and deletion
 
 We keep account and synced information while your account is active or until you delete the relevant data. We retain support correspondence, security logs and diagnostics only as long as needed to resolve issues, protect the service or satisfy legal obligations. Deleted records may persist temporarily in restricted backups until those backups rotate. We use access controls and encrypted network connections. No storage or transmission method can eliminate all risk.
@@ -55,6 +59,27 @@ To delete your account, go to **Profile → Settings → Delete account** in Boo
 ## Your rights and choices
 
 You may request access to or correction of your personal information, request deletion, withdraw consent for optional processing or raise a complaint by emailing [support.boostcam@gmail.com](mailto:support.boostcam@gmail.com). We may verify your identity before acting. We will respond in accordance with applicable law. You may also contact the [Office of the Information and Privacy Commissioner of Alberta](https://oipc.ab.ca/) or your local privacy authority.
+
+### European Economic Area, United Kingdom and Switzerland
+
+Where applicable, Marian Pliatsko is the data controller. Depending on the feature and the law that applies, we process information on the following grounds.
+
+- **Providing the service you request.** Account access, syncing, restoring purchases, providing subscriptions and responding to service requests may require processing to perform our agreement with you. If you do not provide required account information, signed-in features will be unavailable.
+- **Consent.** We seek permission for optional features such as location access. Where processing relies on consent, you may withdraw it at any time using the relevant settings or by contacting us. Withdrawal does not affect the lawfulness of earlier processing.
+- **Legitimate interests.** Where permitted, we use limited network and diagnostic information to secure the service, prevent misuse and investigate faults, subject to your interests and rights.
+- **Legal duties.** We may need to preserve or disclose records to comply with a legal obligation.
+
+Depending on local law, you may also request restriction or portability of your data, object to processing based on legitimate interests and complain to the data protection authority where you live or work. See the [EEA authority directory](https://www.edpb.europa.eu/about-edpb/about-edpb/members_en), [UK Information Commissioner](https://ico.org.uk/) or [Swiss data protection authority](https://www.edoeb.admin.ch/).
+
+### United States
+
+Depending on your state and whether its laws apply, you may have rights to know what information we collect and disclose, obtain a copy, correct or delete information, limit certain uses of sensitive information such as precise location, or appeal a denied request. We do not sell personal information, share it for cross-context behavioral advertising or use it for targeted advertising. We do not discriminate against you for exercising applicable privacy rights. You or an authorized agent may use the contact above to submit a request or appeal. We may ask for proof of authorization.
+
+### Other regions
+
+You may exercise any additional rights available under local law through the same contact. You may also raise concerns with the appropriate authority in your country or region.
+
+## Children and policy updates
 
 Boost Cam is intended for a general audience. If you believe a child provided personal information without required consent, please contact us so we can investigate.
 
